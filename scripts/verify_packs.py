@@ -9,7 +9,7 @@ import zipfile
 import zlib
 from pathlib import Path
 
-DIST_DIR = Path(__file__).resolve().parent / "dist"
+DIST_DIR = Path(__file__).resolve().parent.parent
 
 
 def verify_png(data: bytes, expected_w: int | None = None, expected_h: int | None = None) -> None:

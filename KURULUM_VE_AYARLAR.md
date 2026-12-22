@@ -2,7 +2,7 @@
 
 **Minecraft Java Edition (1.20.x – 1.21.x – 26.x+)** sürümleriyle tam uyumlu, 3B neon çerçeveli ve kendinden aydınlatmalı X-Ray kaynak paketi.
 
-## Üretilen Paketler (`dist/`)
+## Üretilen Paketler (Ana Dizin & Releases)
 
 1. **`Carbon-XRay-Ultimate.zip`** *(Ana Paket)*
    - **61 doğal arazi bloğunu** (taş, kayrak taşı/deepslate, tüf, toprak, kum, çakıl, netherrack, bazalt, end taşı, sculk, pişmiş toprak vb.) yalnızca dünyada gizler; **envanterde, sandıklarda ve elinizde bloklar %100 normal görünür.**
@@ -19,7 +19,7 @@
 
 1. Klavyeden **`Win + R`** tuşlarına basın, kutuya `%appdata%\.minecraft\resourcepacks` yazıp **Enter**'a basın.
    *(Alternatif: Oyun içinde **Seçenekler -> Kaynak Paketleri -> Paket Klasörünü Aç** butonuna tıklayın.)*
-2. `dist/` klasöründeki **`Carbon-XRay-Ultimate.zip`** (ve isterseniz **`Carbon-Fullbright-Addon.zip`**) dosyasını ZIP'ten **çıkarmadan** doğrudan `resourcepacks` klasörüne kopyalayın.
+2. Ana dizindeki (veya [Releases](https://github.com/Tunaergun/carbon-xray-ultimate/releases/tag/v1.0.0) sayfasındaki) **`Carbon-XRay-Ultimate.zip`** (ve isterseniz **`Carbon-Fullbright-Addon.zip`**) dosyasını ZIP'ten **çıkarmadan** doğrudan `resourcepacks` klasörüne kopyalayın. *(Python kurmanıza gerek yoktur.)*
 3. Oyun içinde **Kaynak Paketleri** menüsünden paketi sağ tarafa (**Seçili**) aktarın ve en üstte tutun.
 
 ---
@@ -59,10 +59,11 @@
 
 ## Özelleştirme
 
-İstemediğiniz madenleri (ör. kömür veya bakır) listeden çıkarmak ya da yeni bloklar eklemek için `build_xray_pack.py` içindeki `HIGHLIGHTED_CUBE_ALL` veya `HIDDEN_TERRAIN_GROUPS` listelerini düzenleyip şu komutu çalıştırmanız yeterlidir:
+İstemediğiniz madenleri (ör. kömür veya bakır) listeden çıkarmak ya da yeni bloklar eklemek için `scripts/build_xray_pack.py` içindeki `HIGHLIGHTED_CUBE_ALL` veya `HIDDEN_TERRAIN_GROUPS` listelerini düzenleyip şu komutu çalıştırmanız yeterlidir:
 
 ```powershell
-python build_xray_pack.py
+python scripts/build_xray_pack.py
+python scripts/verify_packs.py
 ```
 
 > **Not:** Bu kaynak paketini yalnızca tek oyunculu (Singleplayer) dünyalarınızda veya kuralları X-Ray kullanımına açıkça izin veren kendi sunucularınızda kullanmanız önerilir.

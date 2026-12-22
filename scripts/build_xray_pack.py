@@ -25,8 +25,8 @@ import zipfile
 import zlib
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
-DIST_DIR = BASE_DIR / "dist"
+BASE_DIR = Path(__file__).resolve().parent.parent
+DIST_DIR = BASE_DIR
 
 
 # ---------------------------------------------------------------------------
